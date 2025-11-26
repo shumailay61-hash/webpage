@@ -1,0 +1,33 @@
+header{
+    text-align:center ;
+    margin: bottom 20px;
+
+}
+nav a {
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight:bold;
+}
+#homepage{
+    background-color: aqua;
+}
+#contactpage{
+    background-color: darksalmon;
+}
+#intro,#goal,#contactForm {
+    padding:20px;
+    border:2px solid;
+    border-radius: 10px;
+    width:80%
+}
+.images{
+    display:flex;
+    justify-content: center;
+    gap:20px;
+}
+.images{
+    width:300px;
+    padding:8px;
+    border:1px solid;
+    border-radius: 5px;
+}
